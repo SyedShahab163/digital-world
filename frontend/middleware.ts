@@ -22,4 +22,6 @@ const nextConfig = {
     nodeMiddleware: true,
   },
 }
-export const config = { matcher: ["/admin/:path*"] };
+//export const config = { matcher: ["/admin/:path*"] };
+// Node.js runtime (not Edge): Vercel Services does not support Edge Functions.
+export const config = { runtime: "nodejs", matcher: ["/admin/:path*"] };
